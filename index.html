@@ -3,97 +3,197 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shall We AI</title>
-<meta name="description" content="Shall We AI is a woman-owned company in Ahmedabad, India, building a portfolio of software products that solve real problems people face.">
+<title>Shall We AI | AI solutions for problems that matter</title>
+<meta name="description" content="Shall We AI is a woman-owned software company in Ahmedabad, India, building a portfolio of AI products that solve real problems faced by real people.">
 <link rel="canonical" href="https://shallweai.com/">
+<link rel="preload" href="assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:title" content="Shall We AI">
-<meta property="og:description" content="A woman-owned company building software for problems people really have.">
+<meta property="og:description" content="AI solutions for problems that matter. A woman-owned software company building a portfolio of products.">
 <meta property="og:url" content="https://shallweai.com/">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0e0e0e" media="(prefers-color-scheme: dark)">
+<meta property="og:image" content="https://shallweai.com/assets/jaini-result.jpg">
+<meta name="theme-color" content="#0b2430">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"Shall We AI","url":"https://shallweai.com/",
- "description":"AI solutions for high-impact problems: software that solves real-world problems faced by someone.",
+ "description":"A woman-owned software company building AI products that solve real-world problems faced by real people.",
+ "founder":{"@type":"Person","name":"Shalvi Vora"},
  "address":{"@type":"PostalAddress","streetAddress":"SF-1, Binori Ambit, S. G. Highway, Thaltej","addressLocality":"Ahmedabad","addressRegion":"Gujarat","postalCode":"380058","addressCountry":"IN"}}
 </script>
 <style>
-:root{--paper:#fff;--ink:#111;--soft:#555;--rule:#111;--link:#1c2ad0}
-@media (prefers-color-scheme:dark){:root{--paper:#0e0e0e;--ink:#f1f1ee;--soft:#a3a3a0;--rule:#f1f1ee;--link:#9aa2ff}}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:400 800;font-display:swap;
+  src:url(assets/manrope-latin.woff2) format("woff2")}
+:root{
+  --ink:#0b2430; --ink-2:#12394a; --teal:#0f5b6e; --gold:#e3a72a; --gold-ink:#2a1d00;
+  --paper:#f5f8f9; --white:#fff; --text:#14262f; --muted:#52646d; --line:#dbe4e8;
+}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);
-  font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
-  font-size:20px;line-height:1.5}
-a{color:var(--link);text-decoration-thickness:.08em;text-underline-offset:.18em}
-a:hover{text-decoration-thickness:.16em}
-a:focus-visible{outline:3px solid var(--link);outline-offset:3px}
-.page{max-width:1040px;margin:0 auto;padding:0 28px}
-.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase}
-.top{display:flex;justify-content:space-between;gap:16px;border-bottom:2px solid var(--rule);padding:18px 0 14px}
-.row{display:grid;grid-template-columns:1fr;gap:10px;padding:34px 0;border-bottom:1px solid var(--rule)}
-.row .label{color:var(--soft)}
-@media(min-width:780px){.row{grid-template-columns:200px 1fr;gap:32px;padding:46px 0}}
-h1{font-size:clamp(2.5rem,7.4vw,5rem);line-height:1;letter-spacing:-.035em;margin:0;font-weight:700;max-width:13em}
-p{margin:0 0 1em;max-width:31em}
-p:last-child{margin-bottom:0}
-.big{font-size:1.5rem;line-height:1.35;max-width:24em}
-.work a.name{font-size:2.2rem;font-weight:700;letter-spacing:-.02em;line-height:1.1}
-address{font-style:normal;line-height:1.6}
-footer{padding:22px 0 40px;color:var(--soft)}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font-family:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  font-size:17px;line-height:1.6;color:var(--text);background:var(--paper)}
+a{color:var(--teal)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 28px}
+
+/* header + hero */
+.hero{background:var(--ink);color:#e9f1f4;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-12%;top:-30%;width:70%;aspect-ratio:1;
+  background:radial-gradient(closest-side,rgba(31,120,142,.45),rgba(31,120,142,0));pointer-events:none}
+header .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:24px;padding-bottom:24px;position:relative}
+.logo{font-weight:800;font-size:1.25rem;letter-spacing:-.01em;color:#fff;text-decoration:none;white-space:nowrap}
+.logo span{color:var(--gold)}
+nav{display:flex;gap:26px}
+@media(max-width:480px){nav{gap:16px}nav a{font-size:.88rem}.logo{font-size:1.1rem}}
+nav a{color:#c9dae1;text-decoration:none;font-weight:600;font-size:.95rem}
+nav a:hover{color:#fff}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:40px;align-items:center;padding-top:36px;padding-bottom:72px;position:relative}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.15fr .85fr;gap:56px;padding-top:56px;padding-bottom:88px}}
+h1{font-size:clamp(2.2rem,5.4vw,3.7rem);line-height:1.06;letter-spacing:-.03em;font-weight:800;margin:0 0 20px;color:#fff}
+h1 em{font-style:normal;color:var(--gold)}
+.sub{font-size:1.2rem;color:#c3d5dc;max-width:32em;margin:0 0 30px}
+.actions{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:10px;
+  font-weight:700;text-decoration:none;font-size:1rem}
+.btn-gold{background:var(--gold);color:var(--gold-ink)}
+.btn-gold:hover{background:#efb63c}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.35);color:#fff}
+.btn-ghost:hover{border-color:#fff}
+
+/* phone */
+.phone-wrap{display:flex;justify-content:center}
+.phone{width:min(280px,72vw);padding:9px;border-radius:44px;background:#0a0f12;
+  box-shadow:0 0 0 2px #26343b,0 30px 60px rgba(0,0,0,.45)}
+.phone img{display:block;width:100%;height:auto;border-radius:36px}
+
+/* sections */
+section{padding:72px 0}
+.kicker{font-weight:700;font-size:.85rem;color:var(--teal);margin:0 0 10px}
+h2{font-size:clamp(1.7rem,3.6vw,2.4rem);line-height:1.12;letter-spacing:-.025em;margin:0 0 18px;font-weight:800;color:var(--ink)}
+.lead{font-size:1.15rem;color:var(--muted);max-width:36em;margin:0}
+.beliefs{display:grid;gap:32px;grid-template-columns:1fr;margin-top:40px}
+@media(min-width:800px){.beliefs{grid-template-columns:repeat(3,1fr);gap:36px}}
+.belief{border-top:3px solid var(--ink);padding-top:16px}
+.belief h3{margin:0 0 8px;font-size:1.15rem;color:var(--ink)}
+.belief p{margin:0;color:var(--muted)}
+
+.products{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cards{display:grid;gap:22px;grid-template-columns:1fr;margin-top:36px}
+@media(min-width:860px){.cards{grid-template-columns:1.6fr 1fr}}
+.card{border:1px solid var(--line);border-radius:16px;padding:32px;background:var(--white)}
+.card-main{display:flex;flex-direction:column;gap:14px;box-shadow:0 10px 30px rgba(11,36,48,.07)}
+.pbrand{display:flex;align-items:center;gap:14px}
+.pbrand img{width:120px;height:auto;display:block}
+.pill{display:inline-block;font-size:.78rem;font-weight:700;padding:3px 10px;border-radius:999px;background:#e3f4ea;color:#17683a}
+.card h3{margin:0;font-size:1.5rem;color:var(--ink)}
+.card p{margin:0;color:var(--muted)}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin:4px 0 6px;padding:0;list-style:none;font-weight:600;color:var(--ink);font-size:.95rem}
+.facts li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--gold);margin-right:8px}
+.card-soon{border-style:dashed;background:transparent;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.card-soon h3{font-size:1.2rem}
+
+.about{display:grid;gap:36px;grid-template-columns:1fr}
+@media(min-width:860px){.about{grid-template-columns:1fr 1fr;gap:64px;align-items:start}}
+.founder{margin-top:26px;padding:18px 22px;border-left:4px solid var(--gold);background:var(--white);border-radius:0 12px 12px 0}
+.founder strong{display:block;color:var(--ink);font-size:1.05rem}
+.founder span{color:var(--muted)}
+
+.contact{background:var(--ink);color:#d6e3e8}
+.contact h2{color:#fff}
+.contact-grid{display:grid;gap:28px;grid-template-columns:1fr}
+@media(min-width:860px){.contact-grid{grid-template-columns:1fr 1fr}}
+address{font-style:normal;line-height:1.75}
+.contact .muted{color:#9fb6bf}
+footer{background:#071a23;color:#8ea6b0;font-size:.9rem;padding:22px 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px}
 </style>
 </head>
 <body>
-<div class="page">
-  <div class="top mono"><span>Shall We AI</span><span>Ahmedabad, India</span></div>
-
-  <main>
-    <div class="row">
-      <div class="label mono">Who we are</div>
-      <div>
-        <h1>A woman-owned company building software for problems people really have.</h1>
+<div class="hero">
+  <header>
+    <div class="wrap">
+      <a class="logo" href="#top">Shall We <span>AI</span></a>
+      <nav aria-label="Main"><a href="#products">Products</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    </div>
+  </header>
+  <div class="wrap hero-grid" id="top">
+    <div>
+      <h1>AI solutions for <em>problems that matter.</em></h1>
+      <p class="sub">Shall We AI is a software company building a portfolio of products that solve real problems faced by real people, for everyone.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="https://jaini.shallweai.com/">Meet Jaini</a>
+        <a class="btn btn-ghost" href="#about">About the company</a>
       </div>
     </div>
+    <div class="phone-wrap">
+      <div class="phone"><img src="assets/jaini-result.jpg" width="506" height="1100" alt="The Jaini app showing a product checked as Jain-friendly" fetchpriority="high"></div>
+    </div>
+  </div>
+</div>
 
-    <div class="row">
-      <div class="label mono">Why it exists</div>
-      <div>
-        <p class="big">Shalvi Vora owns Shall We AI. She started it because she keeps noticing problems around her that software could solve.</p>
-        <p>So she builds. Each product starts with a real person and a real problem she has seen, and it is built to solve that problem properly. Over time, those products add up to a portfolio, each one aimed at someone who needed it.</p>
+<main>
+  <section id="beliefs">
+    <div class="wrap">
+      <p class="kicker">How we work</p>
+      <h2>The problem comes first. The technology follows.</h2>
+      <p class="lead">AI is how we build. It is never the reason we build.</p>
+      <div class="beliefs">
+        <div class="belief"><h3>Real problems</h3><p>Every product starts with a problem a real person faces, not with a technology looking for a use.</p></div>
+        <div class="belief"><h3>High impact</h3><p>We choose problems where good software makes a real difference to someone's day.</p></div>
+        <div class="belief"><h3>For everyone</h3><p>We build for people of every community and background. Our first product began with one community. The next will begin somewhere else.</p></div>
       </div>
     </div>
+  </section>
 
-    <div class="row">
-      <div class="label mono">From Shalvi</div>
-      <div>
-        <p class="big">I look at what is hard for people around me. Some of it is small and daily. Some of it is serious. When I see something software can fix, I want to build the fix.</p>
-        <p>That is the whole idea behind Shall We AI. We use AI to take on problems that matter, for whoever has them. It does not matter who they are. I will keep building from what I see around me, one product at a time.</p>
-        <p>Shalvi Vora</p>
+  <section class="products" id="products">
+    <div class="wrap">
+      <p class="kicker">Products</p>
+      <h2>What we have built</h2>
+      <div class="cards">
+        <article class="card card-main">
+          <div class="pbrand"><img src="assets/jaini-logo.png" alt="Jaini" width="120" height="73"><span class="pill">Live</span></div>
+          <h3>A food scanner for Jain diets</h3>
+          <p>Scan a barcode and see in seconds whether a packaged food fits a Jain diet, which ingredient is the problem, and what to buy instead. It works in four modes, from everyday eating to Paryushan.</p>
+          <ul class="facts"><li>Over 1.3 million products</li><li>iPhone and web</li><li>Free to use</li></ul>
+          <div><a class="btn btn-gold" href="https://jaini.shallweai.com/">Open Jaini</a></div>
+        </article>
+        <article class="card card-soon">
+          <h3>More to come</h3>
+          <p>Each new product will appear here.</p>
+        </article>
       </div>
     </div>
+  </section>
 
-    <div class="row work">
-      <div class="label mono">What we have built</div>
+  <section id="about">
+    <div class="wrap about">
       <div>
-        <p><a class="name" href="https://jaini.shallweai.com/">Jaini</a></p>
-        <p>Eating a Jain diet means reading every label. Jaini scans a barcode and says whether the product fits, which ingredient is the problem, and what to buy instead. It started with one community and one problem. That is how every product here will start.</p>
-        <p>More products are on the way.</p>
+        <p class="kicker">About</p>
+        <h2>A woman-owned company, building a portfolio of products.</h2>
+      </div>
+      <div>
+        <p class="lead">Shall We AI is a woman-owned software company based in Ahmedabad, India. Our vision is to use software to solve real-world problems faced by someone, and to build a portfolio of products that does exactly that.</p>
+        <div class="founder"><strong>Shalvi Vora</strong><span>Founder</span></div>
       </div>
     </div>
+  </section>
 
-    <div class="row">
-      <div class="label mono">Find us</div>
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
       <div>
-        <p><strong>Shall We AI</strong>, a woman-owned business<br>Shalvi Vora, Owner</p>
-        <address>SF-1, Binori Ambit, S. G. Highway, Thaltej<br>
+        <h2>Contact</h2>
+        <p class="muted">Shall We AI, Ahmedabad, India</p>
+      </div>
+      <address>
+        <strong>Shall We AI</strong><br>
+        SF-1, Binori Ambit, S. G. Highway, Thaltej<br>
         Near Binori Hotel<br>
         Ahmedabad, Gujarat 380058<br>
-        India</address>
-      </div>
+        India
+      </address>
     </div>
-  </main>
+  </section>
+</main>
 
-  <footer class="mono">&copy; 2026 Shall We AI</footer>
-</div>
+<footer><div class="wrap"><span>&copy; 2026 Shall We AI</span><span>Ahmedabad, India</span></div></footer>
 </body>
 </html>
