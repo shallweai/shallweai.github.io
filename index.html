@@ -17,6 +17,7 @@
 {"@context":"https://schema.org","@type":"Organization","name":"Shall We AI","url":"https://shallweai.com/",
  "description":"A woman-owned software company building AI products that solve real-world problems faced by real people.",
  "founder":{"@type":"Person","name":"Shalvi Vora"},
+ "email":"hello@shallweai.com",
  "address":{"@type":"PostalAddress","streetAddress":"SF-1, Binori Ambit, S. G. Highway, Thaltej","addressLocality":"Ahmedabad","addressRegion":"Gujarat","postalCode":"380058","addressCountry":"IN"}}
 </script>
 <style>
@@ -102,6 +103,8 @@ h2{font-size:clamp(1.7rem,3.6vw,2.4rem);line-height:1.12;letter-spacing:-.025em;
 .contact-grid{display:grid;gap:28px;grid-template-columns:1fr}
 @media(min-width:860px){.contact-grid{grid-template-columns:1fr 1fr}}
 address{font-style:normal;line-height:1.75}
+.contact a.mail{color:var(--gold);font-weight:700;text-decoration:none}
+.contact a.mail:hover{text-decoration:underline}
 .contact .muted{color:#9fb6bf}
 footer{background:#071a23;color:#8ea6b0;font-size:.9rem;padding:22px 0}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px}
@@ -181,10 +184,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
     <div class="wrap contact-grid">
       <div>
         <h2>Contact</h2>
-        <p class="muted">Shall We AI, Ahmedabad, India</p>
+        <p class="muted">Write to us, or visit our office in Ahmedabad.</p>
       </div>
       <address>
         <strong>Shall We AI</strong><br>
+        <a class="mail" href="mailto:hello@shallweai.com">hello@shallweai.com</a><br>
         SF-1, Binori Ambit, S. G. Highway, Thaltej<br>
         Near Binori Hotel<br>
         Ahmedabad, Gujarat 380058<br>
